@@ -3,7 +3,7 @@
 
 package:
   name: r-mmapcharr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: acd76bceef528c4593e446a956240ba0fff917f13a09f218c3ceb689da12e30a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
